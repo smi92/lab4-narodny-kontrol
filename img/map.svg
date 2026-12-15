@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <rect width="400" height="240" fill="#e8eef3"/>
+  <!-- Реки/парки -->
+  <path d="M0 160 Q80 140 160 170 T320 150 L400 165 L400 240 L0 240 Z" fill="#d4e4d4"/>
+  <path d="M20 60 Q120 90 200 50 T380 70" stroke="#b8d0e8" stroke-width="8" fill="none"/>
+  <!-- Улицы -->
+  <g stroke="#ffffff" stroke-width="3" fill="none">
+    <path d="M0 80 L400 80"/>
+    <path d="M0 130 L400 130"/>
+    <path d="M0 190 L400 190"/>
+    <path d="M80 0 L80 240"/>
+    <path d="M160 0 L160 240"/>
+    <path d="M240 0 L240 240"/>
+    <path d="M320 0 L320 240"/>
+    <path d="M40 20 L360 220"/>
+    <path d="M360 30 L50 210"/>
+  </g>
+  <!-- Кварталы (домики) -->
+  <g fill="#c9d6e0">
+    <rect x="90" y="90" width="20" height="15" rx="2"/>
+    <rect x="120" y="95" width="18" height="12" rx="2"/>
+    <rect x="175" y="88" width="22" height="16" rx="2"/>
+    <rect x="205" y="100" width="16" height="14" rx="2"/>
+    <rect x="255" y="92" width="20" height="15" rx="2"/>
+    <rect x="285" y="98" width="18" height="12" rx="2"/>
+    <rect x="95" y="145" width="20" height="15" rx="2"/>
+    <rect x="180" y="140" width="22" height="14" rx="2"/>
+    <rect x="260" y="145" width="18" height="14" rx="2"/>
+  </g>
+  <!-- Подписи улиц -->
+  <g font-family="Arial" font-size="7" fill="#6b7c8a">
+    <text x="10" y="77">ул. Артема</text>
+    <text x="170" y="127">пр. Ильича</text>
+    <text x="250" y="187">ул. Университетская</text>
+    <text x="82" y="15" transform="rotate(90 82 15)">ул. Челюскинцев</text>
+  </g>
+  <!-- Пин (метка) -->
+  <g transform="translate(200 110)">
+    <path d="M0 -26 C-14 -26 -22 -16 -22 -4 C-22 10 0 26 0 26 C0 26 22 10 22 -4 C22 -16 14 -26 0 -26 Z" fill="#1c5d99" stroke="#fff" stroke-width="2"/>
+    <circle cx="0" cy="-6" r="7" fill="#fff"/>
+  </g>
+  <!-- Второй пин (маленький) -->
+  <g transform="translate(110 165) scale(0.6)">
+    <path d="M0 -26 C-14 -26 -22 -16 -22 -4 C-22 10 0 26 0 26 C0 26 22 10 22 -4 C22 -16 14 -26 0 -26 Z" fill="#d9534f" stroke="#fff" stroke-width="2"/>
+    <circle cx="0" cy="-6" r="7" fill="#fff"/>
+  </g>
+  <!-- Подпись "Карта" -->
+  <text x="200" y="232" font-family="Arial" font-size="10" fill="#555" text-anchor="middle">Карта</text>
+</svg>

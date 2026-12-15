@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход в систему</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1c5d99">
+</head>
+<body>
+<div class="page">
+    <header class="header">
+        <button class="header__btn">☰</button>
+        <div class="header__logo"><div class="header__logo-icon"></div><span>Народный<br>контроль</span></div>
+        <button class="header__btn">✕</button>
+    </header>
+
+    <main class="main">
+        <h1 style="font-size:16px; text-align:center; margin-bottom:15px;">Вход в систему</h1>
+        <input class="input" placeholder="Номер телефона: (071) XXX-XX-XX">
+        <input class="input" placeholder="Код подтверждения: XXX-XXX">
+        <button class="button button--block" style="margin-bottom:10px;">Запросить код</button>
+        <button class="button button--primary button--block">Войти в систему</button>
+        <p style="font-size:11px; text-align:center; margin:15px 0; color:#666;">Для регистрации создайте серую форму заявку. После сохранения вас автоматически авторизует в системе.</p>
+        <button class="button button--block">Пропустить</button>
+    </main>
+
+    <nav class="bottom-nav">
+        <a href="index.html" class="bottom-nav__item"><div class="bottom-nav__icon placeholder"></div>Главная</a>
+        <a href="profile.html" class="bottom-nav__item"><div class="bottom-nav__icon placeholder"></div>Мои обращения</a>
+        <a href="map.html" class="bottom-nav__item"><div class="bottom-nav__icon placeholder"></div>Тепловая карта</a>
+        <a href="transport.html" class="bottom-nav__item"><div class="bottom-nav__icon placeholder"></div>Расписание</a>
+        <a href="categories.html" class="bottom-nav__item"><div class="bottom-nav__icon placeholder"></div>Поиск заявок</a>
+    </nav>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
