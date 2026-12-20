@@ -120,7 +120,7 @@ Service worker и установка PWA работают только на `loc
 
 ### Онлайн
 
-Сайт доступен по адресу: https://smi92.page.gd/lab4/
+Сайт доступен по адресу: https://smi92.github.io/lab4-narodny-kontrol/
 
 ## Проверка
 
